@@ -1,2 +1,14 @@
-node_modules/
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables
 .env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
